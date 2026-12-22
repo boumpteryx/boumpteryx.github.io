@@ -384,7 +384,7 @@ body {
    Career Timeline Figure
    =========================== */
 .timeline-figure {
-    max-width: 900px;
+    max-width: 1100px;
     margin: 0 auto var(--spacing-2xl);
     background-color: var(--bg-primary);
     border-radius: 12px;
@@ -462,6 +462,15 @@ body {
 
 .tf-lane.edu .tf-bar {
     background-color: var(--secondary-color);
+}
+
+.tf-lane.ent .tf-bar {
+    background-color: var(--accent-color);
+}
+
+.tf-bar.tf-sm {
+    padding: 0 3px;
+    font-size: 0.7rem;
 }
 
 
