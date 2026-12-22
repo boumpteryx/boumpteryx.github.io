@@ -381,6 +381,91 @@ body {
 }
 
 /* ===========================
+   Career Timeline Figure
+   =========================== */
+.timeline-figure {
+    max-width: 900px;
+    margin: 0 auto var(--spacing-2xl);
+    background-color: var(--bg-primary);
+    border-radius: 12px;
+    box-shadow: var(--shadow-md);
+    padding: var(--spacing-lg);
+}
+
+.tf-scroll {
+    overflow-x: auto;
+}
+
+.tf-inner {
+    min-width: 700px;
+    padding: 0 1.5rem;
+}
+
+.tf-axis {
+    position: relative;
+    height: 1.5rem;
+}
+
+.tf-axis span {
+    position: absolute;
+    transform: translateX(-50%);
+    font-size: var(--font-size-xs);
+    color: var(--text-secondary);
+}
+
+.tf-lane-title {
+    margin: var(--spacing-sm) 0 var(--spacing-xs);
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-secondary);
+}
+
+.tf-lane {
+    position: relative;
+    height: calc(var(--rows) * 32px);
+    background-image: linear-gradient(to right, var(--border-color) 1px, transparent 1px);
+    background-size: calc(100% / 9) 100%;
+    border-right: 1px solid var(--border-color);
+}
+
+.tf-bar {
+    position: absolute;
+    height: 28px;
+    line-height: 28px;
+    padding: 0 6px;
+    box-sizing: border-box;
+    border-radius: 6px;
+    border-right: 2px solid var(--bg-primary);
+    background-color: var(--primary-color);
+    color: #fff;
+    font-size: var(--font-size-xs);
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.tf-bar.tf-out {
+    overflow: visible;
+}
+
+.tf-bar.tf-out::after {
+    content: attr(data-label);
+    position: absolute;
+    left: 100%;
+    margin-left: 4px;
+    color: var(--text-secondary);
+}
+
+
+
+.tf-lane.edu .tf-bar {
+    background-color: var(--secondary-color);
+}
+
+
+/* ===========================
    Experience Section (Timeline)
    =========================== */
 .timeline {
@@ -601,7 +686,7 @@ body {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: var(--spacing-xl);
-    max-width: 800px;
+    max-width: 1000px;
     margin: 0 auto;
 }
 
